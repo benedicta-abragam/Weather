@@ -1,16 +1,114 @@
-# React + Vite
+# 🌤️ Weather App (React + Axios)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple Weather Application built using **React** that fetches real-time weather data using the **OpenWeatherMap API**. Users can enter a city name and get weather details like temperature, humidity, and description.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search weather by city name
+* 🌡 Displays temperature
+* ☁️ Shows weather condition (e.g., Clouds, Rain)
+* 💧 Displays humidity
+* 📝 Weather description
+* ⚡ Fast API fetching using Axios
+* 🎨 Simple and clean UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Frontend:** React (Vite)
+* **API:** OpenWeatherMap API
+* **HTTP Client:** Axios
+* **Styling:** CSS
+
+---
+
+## 📂 Project Structure
+
+```id="a1k9d2"
+src/
+│
+├── App.jsx
+├── main.jsx
+├── weather.jsx
+└── index.css
+```
+
+---
+
+## ⚙️ How It Works
+
+1. User enters a city name
+2. Clicks on **"Get report"**
+3. Axios sends a request to OpenWeatherMap API
+4. API returns weather data
+5. App displays:
+
+   * City name
+   * Temperature
+   * Weather condition
+   * Humidity
+   * Description
+
+---
+
+## 📦 Installation & Setup
+
+```bash id="p3k92m"
+# Clone the repository
+git clone https://github.com/your-username/weather-app.git
+
+# Go to project folder
+cd weather-app
+
+# Install dependencies
+npm install
+
+# Run the app
+npm run dev
+```
+
+---
+
+## 🔑 API Configuration
+
+This project uses **OpenWeatherMap API**.
+
+Replace your API key in the code:
+
+```js id="z7d8qp"
+https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=YOUR_API_KEY
+```
+
+---
+
+## ⚠️ Note
+
+* Temperature is returned in **Kelvin by default**
+  👉 You can convert it to Celsius:
+
+```js id="c4l8vn"
+settemp((usedata.data.main.temp - 273.15).toFixed(2) + " °C");
+```
+
+---
+
+## 🧪 Future Improvements
+
+* ❌ Show error message for invalid city
+* 🌡 Convert temperature to Celsius properly
+* 📍 Add current location detection
+* ⏱ Add loading spinner
+* 🎨 Improve UI design
+* 💾 Save recent searches
+
+---
+
+
+## ⭐ Feedback
+
+If you like this project, give it a ⭐ and share your feedback!
+
+---
